@@ -22,9 +22,9 @@ Repository Structure
 - README.md: Project overview, KPI summary, and risk findings
 - creditcard.ipynb: Exploratory data analysis, class imbalance and hourly profiling, hourly_fraud_pattern.png generation, and MySQL load script
 - hourly_fraud_pattern.png: Hourly fraud pattern chart exported from creditcard.ipynb
-- sql/fraud_risk_analysis.sql: Database and table setup plus SQL queries for hourly trends, amount buckets, and headline KPIs
+- sqlfraudriskanalysis.sql: Database and table setup plus SQL queries for hourly trends, amount buckets, and headline KPIs
 
 How to Run
 
 1. Run creditcard.ipynb to explore the dataset, generate hourly_fraud_pattern.png, prepare creditcard_sql_summary.csv, and load rows into fintech_fraud.creditcard_txns (using an environment variable or local prompt rather than committing database passwords to GitHub).
-2. Execute sql/fraud_risk_analysis.sql in MySQL Workbench connected to MySQL Server 8.4 (localhost:3306) to reproduce the hourly, amount-bucket, and KPI tables.
+2. Execute sqlfraudriskanalysis.sql in MySQL Workbench connected to MySQL Server 8.4 (localhost:3306) to reproduce the hourly, amount-bucket, and KPI tables.
